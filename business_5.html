@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glamour Salon - Business Directory</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-4">
+            <div class="flex items-center justify-between">
+                <a href="business_directory.html" class="flex items-center space-x-2 hover:text-blue-600">
+                    <i class="fas fa-arrow-left"></i>
+                    <span>Back to Directory</span>
+                </a>
+                <div class="flex items-center space-x-2">
+                    <i class="fas fa-store text-blue-600 text-2xl"></i>
+                    <h1 class="text-2xl font-bold text-gray-800">Business Directory</h1>
+                </div>
+                <div></div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Image -->
+    <div class="relative h-96 bg-gray-300 overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1596728482759-e9b0ae0be2e7?w=1200&h=500&fit=crop" alt="Glamour Salon" class="w-full h-full object-cover">
+        <div class="absolute inset-0 bg-black bg-opacity-40"></div>
+    </div>
+
+    <!-- Business Info Section -->
+    <div class="container mx-auto px-4 py-12">
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+            <!-- Main Content -->
+            <div class="lg:col-span-2">
+                <!-- Header -->
+                <div class="bg-white rounded-lg shadow-lg p-8 mb-8">
+                    <div class="flex items-start justify-between mb-4">
+                        <div>
+                            <h1 class="text-4xl font-bold text-gray-800 mb-2">Glamour Salon</h1>
+                            <p class="text-gray-600 text-lg">Premium Hair & Beauty</p>
+                        </div>
+                        <span class="bg-pink-600 text-white px-4 py-2 rounded-full font-semibold">Salon</span>
+                    </div>
+
+                    <!-- Rating -->
+                    <div class="flex items-center mb-6">
+                        <div class="flex text-yellow-400 text-lg">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <span class="text-gray-700 ml-3 text-lg font-semibold">4.9 out of 5</span>
+                        <span class="text-gray-500 ml-2">(203 reviews)</span>
+                    </div>
+
+                    <!-- Quick Info -->
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                        <div class="border-l-4 border-pink-600 pl-4">
+                            <p class="text-gray-500 text-sm">Location</p>
+                            <p class="text-gray-800 font-semibold">Phoenix</p>
+                        </div>
+                        <div class="border-l-4 border-pink-600 pl-4">
+                            <p class="text-gray-500 text-sm">Phone</p>
+                            <p class="text-gray-800 font-semibold">(555) 567-8901</p>
+                        </div>
+                        <div class="border-l-4 border-pink-600 pl-4">
+                            <p class="text-gray-500 text-sm">Status</p>
+                            <p class="text-green-600 font-semibold">Open Now</p>
+                        </div>
+                        <div class="border-l-4 border-pink-600 pl-4">
+                            <p class="text-gray-500 text-sm">Avg. Cost</p>
+                            <p class="text-gray-800 font-semibold">$60-150</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- About Section -->
+                <div class="bg-white rounded-lg shadow-lg p-8 mb-8">
+                    <h2 class="text-2xl font-bold text-gray-800 mb-4">About</h2>
+                    <p class="text-gray-700 leading-relaxed mb-4">
+                        Glamour Salon is Phoenix's premier destination for luxury hair and beauty services. Our team of award-winning stylists 
+                        and beauty professionals deliver cutting-edge techniques and personalized treatments to enhance your natural beauty.
+                    </p>
+                    <p class="text-gray-700 leading-relaxed">
+                        From trendy haircuts and color treatments to rejuvenating facials and spa services, we provide a complete beauty experience 
+                        in a luxurious and welcoming environment.
+                    </p>
+                </div>
+
+                <!-- Contact & Address -->
+                <div class="bg-white rounded-lg shadow-lg p-8 mb-8">
+                    <h2 class="text-2xl font-bold text-gray-800 mb-6">Contact & Address</h2>
+                    <div class="space-y-4">
+                        <div class="flex items-start">
+                            <i class="fas fa-map-marker-alt text-pink-600 text-xl mt-1 mr-4"></i>
+                            <div>
+                                <h3 class="font-semibold text-gray-800">Address</h3>
+                                <p class="text-gray-600">654 Beauty Street, Phoenix, AZ 85001</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-phone text-pink-600 text-xl mt-1 mr-4"></i>
+                            <div>
+                                <h3 class="font-semibold text-gray-800">Phone</h3>
+                                <p class="text-gray-600">(555) 567-8901</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-envelope text-pink-600 text-xl mt-1 mr-4"></i>
+                            <div>
+                                <h3 class="font-semibold text-gray-800">Email</h3>
+                                <p class="text-gray-600">info@glamoursalon.com</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-globe text-pink-600 text-xl mt-1 mr-4"></i>
+                            <div>
+                                <h3 class="font-semibold text-gray-800">Website</h3>
+                                <p class="text-gray-600">www.glamoursalon.com</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Services -->
+                <div class="bg-white rounded-lg shadow-lg p-8 mb-8">
+                    <h2 class="text-2xl font-bold text-gray-800 mb-6">Services</h2>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div class="border-b pb-3">
+                            <h3 class="font-semibold text-gray-800 mb-1">Hair Services</h3>
+                            <ul class="text-gray-600 text-sm space-y-1">
+                                <li>• Cut & Style</li>
+                                <li>• Color Treatment</li>
+                                <li>• Keratin Therapy</li>
+                                <li>• Hair Extensions</li>
+                            </ul>
+                        </div>
+                        <div class="border-b pb-3">
+                            <h3 class="font-semibold text-gray-800 mb-1">Beauty Services</h3>
+                            <ul class="text-gray-600 text-sm space-y-1">
+                                <li>• Facial</li>
+                                <li>• Waxing</li>
+                                <li>• Manicure/Pedicure</li>
+                                <li>• Massage</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Reviews -->
+                <div class="bg-white rounded-lg shadow-lg p-8">
+                    <h2 class="text-2xl font-bold text-gray-800 mb-6">Customer Reviews</h2>
+                    <div class="space-y-6">
+                        <div class="border-b pb-6">
+                            <div class="flex items-center justify-between mb-2">
+                                <div class="flex items-center">
+                                    <div class="w-10 h-10 bg-pink-600 rounded-full flex items-center justify-center text-white font-bold">V</div>
+                                    <div class="ml-3">
+                                        <p class="font-semibold text-gray-800">Victoria Martinez</p>
+                                        <div class="flex text-yellow-400 text-sm">
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                                <span class="text-gray-500 text-sm">4 days ago</span>
+                            </div>
+                            <p class="text-gray-700">Absolutely love this salon! The stylists are incredibly talented and attentive. Best hair day ever!</p>
+                        </div>
+
+                        <div class="border-b pb-6">
+                            <div class="flex items-center justify-between mb-2">
+                                <div class="flex items-center">
+                                    <div class="w-10 h-10 bg-red-600 rounded-full flex items-center justify-center text-white font-bold">N</div>
+                                    <div class="ml-3">
+                                        <p class="font-semibold text-gray-800">Nicole Brown</p>
+                                        <div class="flex text-yellow-400 text-sm">
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                                <span class="text-gray-500 text-sm">1 week ago</span>
+                            </div>
+                            <p class="text-gray-700">Fantastic facial! The esthetician was so knowledgeable and made me feel so relaxed. Will definitely return!</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sidebar -->
+            <div class="lg:col-span-1">
+                <!-- Action Buttons -->
+                <div class="bg-white rounded-lg shadow-lg p-6 mb-8 sticky top-24">
+                    <button class="w-full bg-pink-600 hover:bg-pink-700 text-white font-bold py-3 rounded-lg mb-3 transition duration-300">
+                        <i class="fas fa-calendar mr-2"></i>Book Now
+                    </button>
+                    <button class="w-full bg-green-600 hover:bg-green-700 text-white font-bold py-3 rounded-lg mb-3 transition duration-300">
+                        <i class="fas fa-directions mr-2"></i>Directions
+                    </button>
+                    <button class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 rounded-lg transition duration-300">
+                        <i class="fas fa-heart mr-2"></i>Save
+                    </button>
+                </div>
+
+                <!-- Services -->
+                <div class="bg-white rounded-lg shadow-lg p-6 mb-8">
+                    <h3 class="text-xl font-bold text-gray-800 mb-4">Services Offered</h3>
+                    <ul class="space-y-2">
+                        <li class="flex items-center text-gray-700">
+                            <i class="fas fa-check text-green-600 mr-3"></i>
+                            Hair Services
+                        </li>
+                        <li class="flex items-center text-gray-700">
+                            <i class="fas fa-check text-green-600 mr-3"></i>
+                            Facial Treatments
+                        </li>
+                        <li class="flex items-center text-gray-700">
+                            <i class="fas fa-check text-green-600 mr-3"></i>
+                            Waxing
+                        </li>
+                        <li class="flex items-center text-gray-700">
+                            <i class="fas fa-check text-green-600 mr-3"></i>
+                            Nails
+                        </li>
+                        <li class="flex items-center text-gray-700">
+                            <i class="fas fa-check text-green-600 mr-3"></i>
+                            Massage
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Amenities -->
+                <div class="bg-white rounded-lg shadow-lg p-6">
+                    <h3 class="text-xl font-bold text-gray-800 mb-4">Amenities</h3>
+                    <ul class="space-y-2">
+                        <li class="flex items-center text-gray-700">
+                            <i class="fas fa-wifi text-pink-600 mr-3"></i>
+                            Free WiFi
+                        </li>
+                        <li class="flex items-center text-gray-700">
+                            <i class="fas fa-coffee text-pink-600 mr-3"></i>
+                            Complimentary Drinks
+                        </li>
+                        <li class="flex items-center text-gray-700">
+                            <i class="fas fa-wheelchair text-pink-600 mr-3"></i>
+                            Wheelchair Access
+                        </li>
+                        <li class="flex items-center text-gray-700">
+                            <i class="fas fa-spa text-pink-600 mr-3"></i>
+                            Relaxation Lounge
+                        </li>
+                        <li class="flex items-center text-gray-700">
+                            <i class="fas fa-credit-card text-pink-600 mr-3"></i>
+                            All Cards Accepted
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12 mt-16">
+        <div class="container mx-auto px-4 text-center">
+            <p>&copy; 2024 Business Directory. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

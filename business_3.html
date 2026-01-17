@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luxury Plaza Hotel - Business Directory</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-4">
+            <div class="flex items-center justify-between">
+                <a href="business_directory.html" class="flex items-center space-x-2 hover:text-blue-600">
+                    <i class="fas fa-arrow-left"></i>
+                    <span>Back to Directory</span>
+                </a>
+                <div class="flex items-center space-x-2">
+                    <i class="fas fa-store text-blue-600 text-2xl"></i>
+                    <h1 class="text-2xl font-bold text-gray-800">Business Directory</h1>
+                </div>
+                <div></div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section with Image -->
+    <div class="relative h-96 bg-gray-300 overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=1200&h=500&fit=crop" alt="Luxury Plaza Hotel" class="w-full h-full object-cover">
+        <div class="absolute inset-0 bg-black bg-opacity-40"></div>
+    </div>
+
+    <!-- Business Info Section -->
+    <div class="container mx-auto px-4 py-12">
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+            <!-- Main Content -->
+            <div class="lg:col-span-2">
+                <!-- Header -->
+                <div class="bg-white rounded-lg shadow-lg p-8 mb-8">
+                    <div class="flex items-start justify-between mb-4">
+                        <div>
+                            <h1 class="text-4xl font-bold text-gray-800 mb-2">Luxury Plaza Hotel</h1>
+                            <p class="text-gray-600 text-lg">5-Star Hotel & Resort</p>
+                        </div>
+                        <span class="bg-purple-600 text-white px-4 py-2 rounded-full font-semibold">Hotel</span>
+                    </div>
+
+                    <!-- Rating -->
+                    <div class="flex items-center mb-6">
+                        <div class="flex text-yellow-400 text-lg">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                        <span class="text-gray-700 ml-3 text-lg font-semibold">4.7 out of 5</span>
+                        <span class="text-gray-500 ml-2">(312 reviews)</span>
+                    </div>
+
+                    <!-- Quick Info -->
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                        <div class="border-l-4 border-purple-600 pl-4">
+                            <p class="text-gray-500 text-sm">Location</p>
+                            <p class="text-gray-800 font-semibold">Chicago</p>
+                        </div>
+                        <div class="border-l-4 border-purple-600 pl-4">
+                            <p class="text-gray-500 text-sm">Phone</p>
+                            <p class="text-gray-800 font-semibold">(555) 345-6789</p>
+                        </div>
+                        <div class="border-l-4 border-purple-600 pl-4">
+                            <p class="text-gray-500 text-sm">Status</p>
+                            <p class="text-green-600 font-semibold">Now Open</p>
+                        </div>
+                        <div class="border-l-4 border-purple-600 pl-4">
+                            <p class="text-gray-500 text-sm">Price Range</p>
+                            <p class="text-gray-800 font-semibold">$$$$</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- About Section -->
+                <div class="bg-white rounded-lg shadow-lg p-8 mb-8">
+                    <h2 class="text-2xl font-bold text-gray-800 mb-4">About</h2>
+                    <p class="text-gray-700 leading-relaxed mb-4">
+                        Luxury Plaza Hotel stands as Chicago's premier destination for upscale accommodation and world-class service. 
+                        With 500+ elegantly appointed rooms, fine dining restaurants, and a state-of-the-art spa, we cater to discerning travelers 
+                        and business professionals alike.
+                    </p>
+                    <p class="text-gray-700 leading-relaxed">
+                        Our dedicated concierge team ensures every guest's stay is exceptional, offering personalized service and exclusive amenities 
+                        that set us apart as the city's finest hotel experience.
+                    </p>
+                </div>
+
+                <!-- Contact & Address -->
+                <div class="bg-white rounded-lg shadow-lg p-8 mb-8">
+                    <h2 class="text-2xl font-bold text-gray-800 mb-6">Contact & Address</h2>
+                    <div class="space-y-4">
+                        <div class="flex items-start">
+                            <i class="fas fa-map-marker-alt text-purple-600 text-xl mt-1 mr-4"></i>
+                            <div>
+                                <h3 class="font-semibold text-gray-800">Address</h3>
+                                <p class="text-gray-600">789 Park Lane, Chicago, IL 60611</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-phone text-purple-600 text-xl mt-1 mr-4"></i>
+                            <div>
+                                <h3 class="font-semibold text-gray-800">Phone</h3>
+                                <p class="text-gray-600">(555) 345-6789</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-envelope text-purple-600 text-xl mt-1 mr-4"></i>
+                            <div>
+                                <h3 class="font-semibold text-gray-800">Email</h3>
+                                <p class="text-gray-600">reservations@luxuryplaza.com</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start">
+                            <i class="fas fa-globe text-purple-600 text-xl mt-1 mr-4"></i>
+                            <div>
+                                <h3 class="font-semibold text-gray-800">Website</h3>
+                                <p class="text-gray-600">www.luxuryplaza.com</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Rooms & Facilities -->
+                <div class="bg-white rounded-lg shadow-lg p-8 mb-8">
+                    <h2 class="text-2xl font-bold text-gray-800 mb-6">Room Types</h2>
+                    <div class="space-y-4">
+                        <div class="border-b pb-4">
+                            <h3 class="font-semibold text-gray-800 mb-2">Deluxe Room</h3>
+                            <p class="text-gray-600">Spacious rooms with city views, starting from $199/night</p>
+                        </div>
+                        <div class="border-b pb-4">
+                            <h3 class="font-semibold text-gray-800 mb-2">Executive Suite</h3>
+                            <p class="text-gray-600">Luxury suites with lounge access, starting from $349/night</p>
+                        </div>
+                        <div>
+                            <h3 class="font-semibold text-gray-800 mb-2">Presidential Suite</h3>
+                            <p class="text-gray-600">Ultimate luxury experience with private terrace, starting from $799/night</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Reviews -->
+                <div class="bg-white rounded-lg shadow-lg p-8">
+                    <h2 class="text-2xl font-bold text-gray-800 mb-6">Guest Reviews</h2>
+                    <div class="space-y-6">
+                        <div class="border-b pb-6">
+                            <div class="flex items-center justify-between mb-2">
+                                <div class="flex items-center">
+                                    <div class="w-10 h-10 bg-purple-600 rounded-full flex items-center justify-center text-white font-bold">R</div>
+                                    <div class="ml-3">
+                                        <p class="font-semibold text-gray-800">Robert Wilson</p>
+                                        <div class="flex text-yellow-400 text-sm">
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                                <span class="text-gray-500 text-sm">5 days ago</span>
+                            </div>
+                            <p class="text-gray-700">Absolutely stunning hotel! The staff went above and beyond to make our stay unforgettable. Will definitely return!</p>
+                        </div>
+
+                        <div class="border-b pb-6">
+                            <div class="flex items-center justify-between mb-2">
+                                <div class="flex items-center">
+                                    <div class="w-10 h-10 bg-indigo-600 rounded-full flex items-center justify-center text-white font-bold">C</div>
+                                    <div class="ml-3">
+                                        <p class="font-semibold text-gray-800">Caroline Lee</p>
+                                        <div class="flex text-yellow-400 text-sm">
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star"></i>
+                                            <i class="fas fa-star-half-alt"></i>
+                                        </div>
+                                    </div>
+                                </div>
+                                <span class="text-gray-500 text-sm">2 weeks ago</span>
+                            </div>
+                            <p class="text-gray-700">Elegant rooms and excellent dining. The spa was heavenly. Only minor issue with room service timing but overall excellent.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Sidebar -->
+            <div class="lg:col-span-1">
+                <!-- Action Buttons -->
+                <div class="bg-white rounded-lg shadow-lg p-6 mb-8 sticky top-24">
+                    <button class="w-full bg-purple-600 hover:bg-purple-700 text-white font-bold py-3 rounded-lg mb-3 transition duration-300">
+                        <i class="fas fa-book mr-2"></i>Book Now
+                    </button>
+                    <button class="w-full bg-green-600 hover:bg-green-700 text-white font-bold py-3 rounded-lg mb-3 transition duration-300">
+                        <i class="fas fa-directions mr-2"></i>Directions
+                    </button>
+                    <button class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 rounded-lg transition duration-300">
+                        <i class="fas fa-heart mr-2"></i>Save
+                    </button>
+                </div>
+
+                <!-- Services -->
+                <div class="bg-white rounded-lg shadow-lg p-6 mb-8">
+                    <h3 class="text-xl font-bold text-gray-800 mb-4">Services</h3>
+                    <ul class="space-y-2">
+                        <li class="flex items-center text-gray-700">
+                            <i class="fas fa-check text-green-600 mr-3"></i>
+                            Room Service
+                        </li>
+                        <li class="flex items-center text-gray-700">
+                            <i class="fas fa-check text-green-600 mr-3"></i>
+                            Concierge
+                        </li>
+                        <li class="flex items-center text-gray-700">
+                            <i class="fas fa-check text-green-600 mr-3"></i>
+                            Spa & Wellness
+                        </li>
+                        <li class="flex items-center text-gray-700">
+                            <i class="fas fa-check text-green-600 mr-3"></i>
+                            Conference Halls
+                        </li>
+                        <li class="flex items-center text-gray-700">
+                            <i class="fas fa-check text-green-600 mr-3"></i>
+                            Valet Parking
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Amenities -->
+                <div class="bg-white rounded-lg shadow-lg p-6">
+                    <h3 class="text-xl font-bold text-gray-800 mb-4">Amenities</h3>
+                    <ul class="space-y-2">
+                        <li class="flex items-center text-gray-700">
+                            <i class="fas fa-wifi text-purple-600 mr-3"></i>
+                            Free WiFi
+                        </li>
+                        <li class="flex items-center text-gray-700">
+                            <i class="fas fa-swimming-pool text-purple-600 mr-3"></i>
+                            Swimming Pool
+                        </li>
+                        <li class="flex items-center text-gray-700">
+                            <i class="fas fa-dumbbell text-purple-600 mr-3"></i>
+                            Fitness Center
+                        </li>
+                        <li class="flex items-center text-gray-700">
+                            <i class="fas fa-utensils text-purple-600 mr-3"></i>
+                            5 Restaurants
+                        </li>
+                        <li class="flex items-center text-gray-700">
+                            <i class="fas fa-wheelchair text-purple-600 mr-3"></i>
+                            Wheelchair Access
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12 mt-16">
+        <div class="container mx-auto px-4 text-center">
+            <p>&copy; 2024 Business Directory. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

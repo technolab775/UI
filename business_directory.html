@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Business Directory - Find Local Businesses</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .fade-in {
+            animation: fadeIn 0.5s ease-in;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        .business-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .business-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-4">
+            <div class="flex items-center justify-between">
+                <div class="flex items-center space-x-2">
+                    <i class="fas fa-store text-blue-600 text-2xl"></i>
+                    <h1 class="text-2xl font-bold text-gray-800">Business Directory</h1>
+                </div>
+                <div class="hidden md:flex items-center space-x-6">
+                    <a href="#" class="text-gray-700 hover:text-blue-600">Home</a>
+                    <a href="#" class="text-gray-700 hover:text-blue-600">About</a>
+                    <a href="#" class="text-gray-700 hover:text-blue-600">Contact</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <div class="bg-gradient-to-r from-blue-600 to-blue-800 text-white py-16">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-4xl font-bold mb-4">Find Local Businesses Near You</h2>
+            <p class="text-xl text-blue-100 mb-8">Search thousands of businesses by city and category</p>
+        </div>
+    </div>
+
+    <!-- Search Section -->
+    <div class="container mx-auto px-4 py-12">
+        <div class="bg-white rounded-lg shadow-lg p-8 -mt-8 relative z-10">
+            <h3 class="text-2xl font-bold mb-6 text-gray-800">Search Businesses</h3>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
+                <!-- City Search -->
+                <div>
+                    <label class="block text-gray-700 font-semibold mb-2">City</label>
+                    <select id="cityFilter" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600">
+                        <option value="">All Cities</option>
+                        <option value="New York">New York</option>
+                        <option value="Los Angeles">Los Angeles</option>
+                        <option value="Chicago">Chicago</option>
+                        <option value="Houston">Houston</option>
+                        <option value="Phoenix">Phoenix</option>
+                        <option value="Miami">Miami</option>
+                        <option value="Seattle">Seattle</option>
+                        <option value="Denver">Denver</option>
+                    </select>
+                </div>
+
+                <!-- Category Search -->
+                <div>
+                    <label class="block text-gray-700 font-semibold mb-2">Category</label>
+                    <select id="categoryFilter" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-600">
+                        <option value="">All Categories</option>
+                        <option value="Restaurant">Restaurant</option>
+                        <option value="Cafe">Cafe</option>
+                        <option value="Hotel">Hotel</option>
+                        <option value="Gym">Gym</option>
+                        <option value="Salon">Salon</option>
+                        <option value="Hospital">Hospital</option>
+                        <option value="Shop">Shop</option>
+                        <option value="Pharmacy">Pharmacy</option>
+                    </select>
+                </div>
+
+                <!-- Search Button -->
+                <div class="flex items-end">
+                    <button id="searchBtn" class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-6 rounded-lg transition duration-300">
+                        <i class="fas fa-search mr-2"></i>Search
+                    </button>
+                </div>
+            </div>
+
+            <!-- Results Count -->
+            <div class="text-gray-600 text-sm">
+                Showing <span id="resultCount">12</span> businesses
+            </div>
+        </div>
+    </div>
+
+    <!-- Business Grid -->
+    <div class="container mx-auto px-4 py-12">
+        <div id="businessGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!-- Business cards will be inserted here by JavaScript -->
+        </div>
+    </div>
+
+    <!-- No Results Message -->
+    <div id="noResults" class="hidden container mx-auto px-4 py-12 text-center">
+        <i class="fas fa-search text-6xl text-gray-400 mb-4"></i>
+        <h3 class="text-2xl font-bold text-gray-800 mb-2">No Businesses Found</h3>
+        <p class="text-gray-600">Try adjusting your search filters</p>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-12 mt-16">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <h4 class="text-lg font-bold mb-4">About Us</h4>
+                    <p class="text-gray-400">Find the best local businesses in your area with our comprehensive directory.</p>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Quick Links</h4>
+                    <ul class="text-gray-400 space-y-2">
+                        <li><a href="#" class="hover:text-white">Home</a></li>
+                        <li><a href="#" class="hover:text-white">Browse</a></li>
+                        <li><a href="#" class="hover:text-white">Add Business</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Popular Cities</h4>
+                    <ul class="text-gray-400 space-y-2">
+                        <li><a href="#" class="hover:text-white">New York</a></li>
+                        <li><a href="#" class="hover:text-white">Los Angeles</a></li>
+                        <li><a href="#" class="hover:text-white">Chicago</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-4">Contact</h4>
+                    <p class="text-gray-400">Email: info@businessdirectory.com</p>
+                    <p class="text-gray-400">Phone: (555) 123-4567</p>
+                </div>
+            </div>
+            <hr class="border-gray-700 mb-8">
+            <div class="text-center text-gray-400">
+                <p>&copy; 2024 Business Directory. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Sample Business Data
+        const businesses = [
+            {
+                id: 1,
+                name: "The Golden Fork",
+                category: "Restaurant",
+                city: "New York",
+                rating: 4.8,
+                reviews: 245,
+                address: "123 Main St",
+                phone: "(555) 123-4567",
+                image: "https://images.unsplash.com/photo-1517457373614-b7152f800fd1?w=400&h=300&fit=crop"
+            },
+            {
+                id: 2,
+                name: "Urban Cafe",
+                category: "Cafe",
+                city: "Los Angeles",
+                rating: 4.6,
+                reviews: 189,
+                address: "456 Oak Ave",
+                phone: "(555) 234-5678",
+                image: "https://images.unsplash.com/photo-1445521910577-543bc2c3a7df?w=400&h=300&fit=crop"
+            },
+            {
+                id: 3,
+                name: "Luxury Plaza Hotel",
+                category: "Hotel",
+                city: "Chicago",
+                rating: 4.7,
+                reviews: 312,
+                address: "789 Park Ln",
+                phone: "(555) 345-6789",
+                image: "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=400&h=300&fit=crop"
+            },
+            {
+                id: 4,
+                name: "FitLife Gym",
+                category: "Gym",
+                city: "Houston",
+                rating: 4.5,
+                reviews: 156,
+                address: "321 Fitness Rd",
+                phone: "(555) 456-7890",
+                image: "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=400&h=300&fit=crop"
+            },
+            {
+                id: 5,
+                name: "Glamour Salon",
+                category: "Salon",
+                city: "Phoenix",
+                rating: 4.9,
+                reviews: 203,
+                address: "654 Beauty St",
+                phone: "(555) 567-8901",
+                image: "https://images.unsplash.com/photo-1596728482759-e9b0ae0be2e7?w=400&h=300&fit=crop"
+            },
+            {
+                id: 6,
+                name: "Hope Medical Center",
+                category: "Hospital",
+                city: "Miami",
+                rating: 4.7,
+                reviews: 421,
+                address: "987 Health Ave",
+                phone: "(555) 678-9012",
+                image: "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=400&h=300&fit=crop"
+            },
+            {
+                id: 7,
+                name: "Retro Records Shop",
+                category: "Shop",
+                city: "Seattle",
+                rating: 4.4,
+                reviews: 98,
+                address: "111 Vintage Ln",
+                phone: "(555) 789-0123",
+                image: "https://images.unsplash.com/photo-1556742212-5b321f3c261d?w=400&h=300&fit=crop"
+            },
+            {
+                id: 8,
+                name: "HealthCare Pharmacy",
+                category: "Pharmacy",
+                city: "Denver",
+                rating: 4.8,
+                reviews: 267,
+                address: "222 Medical Dr",
+                phone: "(555) 890-1234",
+                image: "https://images.unsplash.com/photo-1576091160550-112fate1f56d?w=400&h=300&fit=crop"
+            },
+            {
+                id: 9,
+                name: "Sunset Bistro",
+                category: "Restaurant",
+                city: "Los Angeles",
+                rating: 4.6,
+                reviews: 178,
+                address: "333 Culinary Ave",
+                phone: "(555) 901-2345",
+                image: "https://images.unsplash.com/photo-1504674900152-b8b29e94345b?w=400&h=300&fit=crop"
+            },
+            {
+                id: 10,
+                name: "Morning Brew Coffee",
+                category: "Cafe",
+                city: "Chicago",
+                rating: 4.7,
+                reviews: 234,
+                address: "444 Coffee St",
+                phone: "(555) 012-3456",
+                image: "https://images.unsplash.com/photo-1493857671505-72967e2e2760?w=400&h=300&fit=crop"
+            },
+            {
+                id: 11,
+                name: "Riverside Resort",
+                category: "Hotel",
+                city: "Phoenix",
+                rating: 4.5,
+                reviews: 289,
+                address: "555 Hospitality Ln",
+                phone: "(555) 123-5679",
+                image: "https://images.unsplash.com/photo-1470511632776-afb6f4fb0340?w=400&h=300&fit=crop"
+            },
+            {
+                id: 12,
+                name: "PowerFit Studio",
+                category: "Gym",
+                city: "New York",
+                rating: 4.6,
+                reviews: 145,
+                address: "666 Athletic Ave",
+                phone: "(555) 234-5679",
+                image: "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=400&h=300&fit=crop"
+            }
+        ];
+
+        // Function to render business cards
+        function renderBusinesses(filteredBusinesses) {
+            const grid = document.getElementById('businessGrid');
+            const noResults = document.getElementById('noResults');
+            const resultCount = document.getElementById('resultCount');
+
+            if (filteredBusinesses.length === 0) {
+                grid.innerHTML = '';
+                noResults.classList.remove('hidden');
+                resultCount.textContent = '0';
+                return;
+            }
+
+            noResults.classList.add('hidden');
+            resultCount.textContent = filteredBusinesses.length;
+
+            grid.innerHTML = filteredBusinesses.map(business => `
+                <div class="business-card bg-white rounded-lg overflow-hidden shadow-lg fade-in">
+                    <div class="relative h-48 overflow-hidden bg-gray-200">
+                        <img src="${business.image}" alt="${business.name}" class="w-full h-full object-cover">
+                        <div class="absolute top-2 right-2 bg-blue-600 text-white px-3 py-1 rounded-full text-sm font-semibold">
+                            ${business.category}
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">${business.name}</h3>
+                        <div class="flex items-center mb-3">
+                            <div class="flex text-yellow-400">
+                                ${Array(5).fill(0).map((_, i) => `<i class="fas fa-star${i < Math.floor(business.rating) ? '' : '-half-alt'} text-xs"></i>`).join('')}
+                            </div>
+                            <span class="text-gray-600 ml-2 text-sm">${business.rating} (${business.reviews} reviews)</span>
+                        </div>
+                        <div class="space-y-2 text-gray-600 text-sm mb-4">
+                            <div><i class="fas fa-map-marker-alt text-blue-600 w-4"></i> ${business.address}</div>
+                            <div><i class="fas fa-city text-blue-600 w-4"></i> ${business.city}</div>
+                            <div><i class="fas fa-phone text-blue-600 w-4"></i> ${business.phone}</div>
+                        </div>
+                        <a href="business_${business.id}.html" class="inline-block w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-2 rounded-lg transition duration-300 text-center">
+                            View Details
+                        </a>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        // Filter function
+        function filterBusinesses() {
+            const city = document.getElementById('cityFilter').value;
+            const category = document.getElementById('categoryFilter').value;
+
+            const filtered = businesses.filter(business => {
+                const cityMatch = !city || business.city === city;
+                const categoryMatch = !category || business.category === category;
+                return cityMatch && categoryMatch;
+            });
+
+            renderBusinesses(filtered);
+        }
+
+        // Event listeners
+        document.getElementById('searchBtn').addEventListener('click', filterBusinesses);
+        document.getElementById('cityFilter').addEventListener('change', filterBusinesses);
+        document.getElementById('categoryFilter').addEventListener('change', filterBusinesses);
+
+        // Initial render
+        renderBusinesses(businesses);
+    </script>
+</body>
+</html>
